@@ -3,7 +3,7 @@
 A modern 3D personal portfolio website built with **React, TypeScript, Vite, Tailwind CSS, Three.js, and Framer Motion**.  
 This portfolio showcases my projects, skills, certifications, achievements, education, and experience as a **Junior AI Engineer**.
 
-🔗 **Live Portfolio:** Coming Soon
+🔗 **Live Portfolio:** https://vanji-portfolio.vercel.app/
 
 ---
 
