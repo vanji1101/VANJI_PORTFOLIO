@@ -20,12 +20,14 @@ export type TTestimonial = {
 
 export type TProject = {
   description: string;
+  features: string[];
   tags: {
     name: string;
     color: string;
   }[];
   image: string;
   sourceCodeLink: string;
+  demoLink: string;
 } & Required<Pick<TCommonProps, "name">>;
 
 export type TTechnology = Required<Omit<TCommonProps, "title">>;
@@ -42,3 +44,30 @@ export type TMotion = {
   delay: number;
   duration: number;
 };
+
+export type TEducation = {
+  degree: string;
+  institution: string;
+  details: string;
+  year: string;
+  iconBg: string;
+  icon?: string;
+};
+
+export type TCertification = {
+  title: string;
+  issuer: string;
+  date?: string;
+  credentialUrl: string;
+};
+
+export type TAchievement = {
+  title: string;
+  description: string;
+};
+
+export type TSkillData = {
+  name: string;
+  percentage: number;
+};
+

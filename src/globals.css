@@ -202,3 +202,130 @@
       -2.6em 0em 0 0em rgba(255, 255, 255, 0.7), -1.8em -1.8em 0 0em #ffffff;
   }
 }
+
+/* Premium Light Mode styles */
+.light-mode {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.light-mode .bg-primary {
+  background-color: #f1f5f9 !important;
+}
+
+.light-mode .text-white {
+  color: #1e293b !important;
+}
+
+.light-mode .text-secondary {
+  color: #475569 !important;
+}
+
+.light-mode .bg-tertiary {
+  background-color: #ffffff !important;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1) !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+
+.light-mode .bg-black-100 {
+  background-color: #f8fafc !important;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1) !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+
+.light-mode .bg-black-200 {
+  background-color: #f1f5f9 !important;
+}
+
+.light-mode .text-white-100 {
+  color: #334155 !important;
+}
+
+.light-mode nav.bg-primary {
+  background-color: rgba(241, 245, 249, 0.8) !important;
+  backdrop-filter: blur(8px) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.light-mode nav.bg-transparent {
+  background-color: transparent !important;
+}
+
+.light-mode .bg-hero-pattern {
+  background-image: none !important;
+  background: radial-gradient(circle at top left, #cbd5e1 0%, #f1f5f9 100%) !important;
+}
+
+.light-mode input, .light-mode textarea {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.light-mode input::placeholder, .light-mode textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.light-mode .black-gradient {
+  background: linear-gradient(to right, #64748b, #475569) !important;
+}
+
+.light-mode .border-secondary {
+  border-color: #94a3b8 !important;
+}
+
+.light-mode .bg-secondary {
+  background-color: #64748b !important;
+}
+
+/* ─── Light Mode: Experience Section (custom timeline) ───────────────── */
+
+/* Card background */
+.light-mode .experience-card {
+  background: #ffffff !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Role title */
+.light-mode .experience-title {
+  color: #1e293b !important;
+}
+
+/* Company name */
+.light-mode .experience-company {
+  color: #6d28d9 !important;
+}
+
+/* Bullet point text */
+.light-mode .experience-point {
+  color: #374151 !important;
+}
+
+/* Bullet dot */
+.light-mode .experience-card ul li::marker {
+  color: #7c3aed !important;
+}
+
+/* Date text */
+.light-mode .experience-date {
+  color: #374151 !important;
+}
+
+/* Contact Info Card - Light Mode Overrides */
+.light-mode .contact-card {
+  background-color: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04), 0 1px 4px rgba(0, 0, 0, 0.02) !important;
+}
+
+.light-mode .contact-card a,
+.light-mode .contact-card span:not(.text-secondary) {
+  color: #1e293b !important;
+}
+
+.light-mode .contact-card a:hover {
+  color: #915EFF !important;
+}
+
+
+

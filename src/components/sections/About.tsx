@@ -55,6 +55,25 @@ const About = () => {
         {config.sections.about.content}
       </motion.p>
 
+      {/* Project Statistics Cards */}
+      <div className="mt-12 grid grid-cols-2 gap-6 md:grid-cols-4">
+        {[
+          { value: "4+", label: "Projects Completed" },
+          { value: "5+", label: "Certifications" },
+          { value: "3+", label: "Internship & Trainings" },
+          { value: "8.2", label: "B.Tech CGPA" },
+        ].map((stat, i) => (
+          <motion.div
+            key={i}
+            variants={fadeIn("up", "spring", i * 0.25, 0.75)}
+            className="flex flex-col items-center justify-center rounded-2xl bg-tertiary p-6 border border-secondary/10 shadow-lg text-center hover:border-[#915EFF]/50 transition duration-300 hover:scale-105"
+          >
+            <span className="text-[36px] font-black text-[#915EFF]">{stat.value}</span>
+            <span className="mt-2 text-[14px] font-semibold text-secondary uppercase tracking-wider">{stat.label}</span>
+          </motion.div>
+        ))}
+      </div>
+
       <div className="mt-20 flex flex-wrap gap-10 max-sm:justify-center">
         {services.map((service, index) => (
           <ServiceCard key={service.title} index={index} {...service} />

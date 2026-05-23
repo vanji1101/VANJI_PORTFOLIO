@@ -4,12 +4,15 @@ import {
   About,
   Contact,
   Experience,
-  Feedbacks,
   Hero,
   Navbar,
-  Tech,
   Works,
   StarsCanvas,
+  Skills,
+  Education,
+  Certifications,
+  Achievements,
+  ResumeSection,
 } from "./components";
 import { useEffect } from "react";
 import { config } from "./constants/config";
@@ -29,10 +32,13 @@ const App = () => {
           <Hero />
         </div>
         <About />
+        <Skills />
+        <Education />
         <Experience />
-        <Tech />
         <Works />
-        <Feedbacks />
+        <Certifications />
+        <Achievements />
+        <ResumeSection />
         <div className="relative z-0">
           <Contact />
           <StarsCanvas />
@@ -43,3 +49,4 @@ const App = () => {
 };
 
 export default App;
+
