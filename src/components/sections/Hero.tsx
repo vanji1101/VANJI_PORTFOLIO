@@ -6,14 +6,14 @@ const Hero = () => {
   return (
     <section className={`relative mx-auto h-screen w-full`}>
       <div
-        className={`absolute inset-0 top-[120px] mx-auto max-w-7xl ${styles.paddingX} flex flex-row items-start gap-5`}
+        className={`absolute inset-0 top-[120px] sm:top-[120px] mx-auto max-w-7xl ${styles.paddingX} flex flex-col sm:flex-row items-center sm:items-start justify-center sm:justify-start gap-5 text-center sm:text-left`}
       >
-        <div className="mt-5 flex flex-col items-center justify-center">
+        <div className="mt-5 hidden sm:flex flex-col items-center justify-center">
           <div className="h-5 w-5 rounded-full bg-[#915EFF]" />
           <div className="violet-gradient h-40 w-1 sm:h-80" />
         </div>
 
-        <div className="z-10">
+        <div className="z-10 flex flex-col items-center sm:items-start">
           <h1 className={`${styles.heroHeadText} text-white`}>
             Hi, I'm <span className="text-[#915EFF]">{config.hero.name}</span>
           </h1>
@@ -23,7 +23,7 @@ const Hero = () => {
           </p>
 
           {/* Social Media Icons */}
-          <div className="mt-3 flex items-center gap-4">
+          <div className="mt-3 flex items-center gap-4 justify-center sm:justify-start">
             <a
               href="https://github.com/vanji1101"
               target="_blank"
@@ -52,10 +52,10 @@ const Hero = () => {
           </div>
 
           {/* CTA Action Buttons */}
-          <div className="mt-4 flex flex-wrap gap-4">
+          <div className="mt-4 flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-stretch sm:items-start justify-center sm:justify-start">
             <a
               href="#projects"
-              className="rounded-xl bg-[#915EFF] px-6 py-3 text-center text-[16px] font-bold text-white shadow-lg shadow-[#915eff]/20 transition duration-300 hover:-translate-y-0.5 hover:bg-[#804dee] hover:shadow-[#915eff]/40 active:translate-y-0"
+              className="rounded-xl bg-[#915EFF] px-6 py-3 text-center text-[16px] font-bold text-white shadow-lg shadow-[#915eff]/20 transition duration-300 hover:-translate-y-0.5 hover:bg-[#804dee] hover:shadow-[#915eff]/40 active:translate-y-0 w-full sm:w-auto"
             >
               View Projects
             </a>
@@ -64,14 +64,14 @@ const Hero = () => {
             <a
               href="/resume/vanji_resume.pdf"
               download
-              className="rounded-xl border-2 border-[#915EFF] px-6 py-3 text-center text-[16px] font-bold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#915EFF]/10 active:translate-y-0"
+              className="rounded-xl border-2 border-[#915EFF] px-6 py-3 text-center text-[16px] font-bold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#915EFF]/10 active:translate-y-0 w-full sm:w-auto"
             >
               Download Resume
             </a>
 
             <a
               href="#contact"
-              className="rounded-xl border border-secondary px-6 py-3 text-center text-[16px] font-bold text-secondary transition duration-300 hover:-translate-y-0.5 hover:border-white hover:text-white active:translate-y-0"
+              className="rounded-xl border border-secondary px-6 py-3 text-center text-[16px] font-bold text-secondary transition duration-300 hover:-translate-y-0.5 hover:border-white hover:text-white active:translate-y-0 w-full sm:w-auto"
             >
               Contact Me
             </a>

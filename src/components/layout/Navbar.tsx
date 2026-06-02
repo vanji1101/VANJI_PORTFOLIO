@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-import { styles } from "../../constants/styles";
 import { navLinks } from "../../constants";
 import { logo, menu, close } from "../../assets";
 
@@ -60,22 +59,20 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`${
-        styles.paddingX
-      } fixed top-0 z-20 flex w-full items-center py-5 ${
+      className={`sm:px-16 px-4 fixed top-0 z-20 flex w-full items-center py-5 ${
         scrolled ? "bg-primary" : "bg-transparent"
       }`}
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between">
         <Link
           to="/"
-          className="flex items-center gap-2"
+          className="flex items-center gap-2 min-w-0"
           onClick={() => {
             window.scrollTo(0, 0);
           }}
         >
-          <img src={logo} alt="logo" className="h-9 w-9 object-contain" />
-          <p className="flex cursor-pointer text-[18px] font-bold text-white ">
+          <img src={logo} alt="logo" className="h-9 w-9 object-contain flex-shrink-0" />
+          <p className="flex cursor-pointer text-[15px] xs:text-[18px] font-bold text-white truncate whitespace-nowrap">
             VANJINATHAN U
           </p>
         </Link>
@@ -111,10 +108,10 @@ const Navbar = () => {
           </button>
         </div>
 
-        <div className="flex flex-1 items-center justify-end sm:hidden gap-4">
+        <div className="flex flex-1 items-center justify-end sm:hidden gap-3">
           <button
             onClick={toggleTheme}
-            className="flex h-9 w-9 items-center justify-center rounded-full bg-tertiary border border-secondary/15 text-white transition duration-300"
+            className="flex h-9 w-9 items-center justify-center rounded-full bg-tertiary border border-secondary/15 text-white transition duration-300 flex-shrink-0"
             title="Toggle Theme"
           >
             {theme === "dark" ? (
@@ -131,14 +128,14 @@ const Navbar = () => {
           <img
             src={toggle ? close : menu}
             alt="menu"
-            className="h-[28px] w-[28px] object-contain"
+            className="h-[28px] w-[28px] object-contain cursor-pointer"
             onClick={() => setToggle(!toggle)}
           />
 
           <div
             className={`${
               !toggle ? "hidden" : "flex"
-            } black-gradient absolute right-0 top-20 z-10 mx-4 my-2 min-w-[140px] rounded-xl p-6`}
+            } black-gradient absolute right-4 top-20 z-10 min-w-[140px] rounded-xl p-6`}
           >
             <ul className="flex flex-1 list-none flex-col items-start justify-end gap-4">
               {navLinks.map((nav) => (

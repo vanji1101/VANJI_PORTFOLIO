@@ -56,7 +56,7 @@ const About = () => {
       </motion.p>
 
       {/* Project Statistics Cards */}
-      <div className="mt-12 grid grid-cols-2 gap-6 md:grid-cols-4">
+      <div className="mt-12 grid grid-cols-1 xs:grid-cols-2 md:grid-cols-4 gap-6">
         {[
           { value: "4+", label: "Projects Completed" },
           { value: "5+", label: "Certifications" },

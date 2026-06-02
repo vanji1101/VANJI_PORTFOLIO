@@ -71,7 +71,7 @@ const Contact = () => {
     >
       <motion.div
         variants={slideIn("left", "tween", 0.2, 1)}
-        className="bg-black-100 xl:flex-[0.58] w-full rounded-2xl p-8"
+        className="bg-black-100 xl:flex-[0.58] w-full rounded-2xl p-6 sm:p-8"
       >
         <Header useMotion={false} {...config.contact} />
 

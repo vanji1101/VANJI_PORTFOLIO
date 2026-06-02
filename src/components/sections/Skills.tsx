@@ -112,7 +112,7 @@ const Skills = () => {
               viewBox={`0 0 ${CHART_W} ${CHART_H}`}
               preserveAspectRatio="xMidYMid meet"
               className="w-full"
-              style={{ minWidth: 320, maxHeight: 340 }}
+              style={{ maxHeight: 340 }}
             >
               <defs>
                 <linearGradient id="barGradientDark" x1="0" y1="0" x2="0" y2="1">

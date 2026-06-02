@@ -11,7 +11,7 @@ const ResumeSection = () => {
       <div className="mt-12 w-full flex justify-center">
         <motion.div
           variants={fadeIn("up", "spring", 0.2, 0.75)}
-          className="bg-tertiary w-full max-w-4xl p-8 rounded-2xl border border-secondary/10 flex flex-col md:flex-row items-center justify-between gap-8 shadow-card hover:border-[#915EFF]/50 transition duration-300"
+          className="bg-tertiary w-full max-w-4xl p-6 sm:p-8 rounded-2xl border border-secondary/10 flex flex-col md:flex-row items-center justify-between gap-8 shadow-card hover:border-[#915EFF]/50 transition duration-300"
         >
           <div className="flex-1">
             <h3 className="text-white text-[22px] font-bold">
