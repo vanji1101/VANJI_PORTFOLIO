@@ -55,7 +55,7 @@ const CardContent: React.FC<{ experience: TExperience; accent: string }> = ({
   <motion.div
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true }}
+    viewport={{ once: true, amount: 0.05 }}
     transition={{ duration: 0.5 }}
     className="experience-card bg-[#1d1836] rounded-xl p-6 shadow-xl w-full"
     style={{ borderTop: `3px solid ${accent}` }}

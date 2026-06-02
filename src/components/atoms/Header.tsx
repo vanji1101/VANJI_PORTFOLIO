@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
 import { styles } from "../../constants/styles";
@@ -11,6 +11,22 @@ interface IHeader {
 }
 
 export const Header: React.FC<IHeader> = ({ useMotion, p, h2 }) => {
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(max-width: 640px)");
+    setIsMobile(mediaQuery.matches);
+
+    const handleMediaQueryChange = (event: MediaQueryListEvent) => {
+      setIsMobile(event.matches);
+    };
+
+    mediaQuery.addEventListener("change", handleMediaQueryChange);
+    return () => {
+      mediaQuery.removeEventListener("change", handleMediaQueryChange);
+    };
+  }, []);
+
   const Content = () => (
     <>
       <p className={styles.sectionSubText}>{p}</p>
@@ -18,7 +34,7 @@ export const Header: React.FC<IHeader> = ({ useMotion, p, h2 }) => {
     </>
   );
 
-  return useMotion === true ? (
+  return (useMotion === true && !isMobile) ? (
     <motion.div variants={textVariant()}>
       <Content />
     </motion.div>

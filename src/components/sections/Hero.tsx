@@ -4,9 +4,9 @@ import { config } from "../../constants/config";
 
 const Hero = () => {
   return (
-    <section className={`relative mx-auto h-screen w-full`}>
+    <section className={`relative mx-auto min-h-[650px] sm:min-h-screen h-auto sm:h-screen w-full flex flex-col justify-center sm:block pt-[120px] sm:pt-0 pb-10 sm:pb-0`}>
       <div
-        className={`absolute inset-0 top-[120px] sm:top-[120px] mx-auto max-w-7xl ${styles.paddingX} flex flex-col sm:flex-row items-center sm:items-start justify-center sm:justify-start gap-5 text-center sm:text-left`}
+        className={`relative sm:absolute inset-0 sm:top-[120px] top-0 mx-auto max-w-7xl ${styles.paddingX} flex flex-col sm:flex-row items-center sm:items-start justify-center sm:justify-start gap-5 text-center sm:text-left w-full`}
       >
         <div className="mt-5 hidden sm:flex flex-col items-center justify-center">
           <div className="h-5 w-5 rounded-full bg-[#915EFF]" />

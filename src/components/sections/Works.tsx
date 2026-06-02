@@ -1,3 +1,4 @@
+import React, { useState, useEffect } from "react";
 import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 
@@ -19,14 +20,39 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
   sourceCodeLink,
   demoLink,
 }) => {
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(max-width: 640px)");
+    setIsMobile(mediaQuery.matches);
+
+    const handleMediaQueryChange = (event: MediaQueryListEvent) => {
+      setIsMobile(event.matches);
+    };
+
+    mediaQuery.addEventListener("change", handleMediaQueryChange);
+    return () => {
+      mediaQuery.removeEventListener("change", handleMediaQueryChange);
+    };
+  }, []);
+
   return (
     <motion.div
-      variants={fadeIn("up", "spring", index * 0.5, 0.75)}
-      className="w-full sm:w-[360px] flex flex-col"
+      {...(isMobile
+        ? {
+            initial: { opacity: 0, y: 20 },
+            whileInView: { opacity: 1, y: 0 },
+            viewport: { once: true, amount: 0.05 },
+            transition: { duration: 0.5, delay: index * 0.1 },
+          }
+        : {
+            variants: fadeIn("up", "spring", index * 0.5, 0.75),
+          })}
+      className="w-full max-w-sm mx-auto flex flex-col h-full"
     >
       <Tilt
-        glareEnable
-        tiltEnable
+        glareEnable={!isMobile}
+        tiltEnable={!isMobile}
         tiltMaxAngleX={15}
         tiltMaxAngleY={15}
         glareColor="#aaa6c3"
@@ -113,20 +139,42 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
 };
 
 const Works = () => {
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(max-width: 640px)");
+    setIsMobile(mediaQuery.matches);
+
+    const handleMediaQueryChange = (event: MediaQueryListEvent) => {
+      setIsMobile(event.matches);
+    };
+
+    mediaQuery.addEventListener("change", handleMediaQueryChange);
+    return () => {
+      mediaQuery.removeEventListener("change", handleMediaQueryChange);
+    };
+  }, []);
+
   return (
     <>
       <Header useMotion={true} {...config.sections.works} />
 
       <div className="flex w-full">
-        <motion.p
-          variants={fadeIn("", "", 0.1, 1)}
-          className="text-secondary mt-3 max-w-3xl text-[17px] leading-[30px]"
-        >
-          {config.sections.works.content}
-        </motion.p>
+        {isMobile ? (
+          <p className="text-secondary mt-3 max-w-3xl text-[17px] leading-[30px]">
+            {config.sections.works.content}
+          </p>
+        ) : (
+          <motion.p
+            variants={fadeIn("", "", 0.1, 1)}
+            className="text-secondary mt-3 max-w-3xl text-[17px] leading-[30px]"
+          >
+            {config.sections.works.content}
+          </motion.p>
+        )}
       </div>
 
-      <div className="mt-20 flex flex-wrap gap-7 max-sm:justify-center items-stretch">
+      <div className="mt-12 sm:mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch w-full">
         {projects.map((project, index) => (
           <ProjectCard key={`project-${index}`} index={index} {...project} />
         ))}

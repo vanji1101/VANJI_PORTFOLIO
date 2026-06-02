@@ -155,7 +155,7 @@ const Contact = () => {
 
       <motion.div
         variants={slideIn("right", "tween", 0.2, 1)}
-        className="h-[350px] md:h-[450px] xl:h-[550px] xl:flex-[0.42] w-full flex items-center justify-center"
+        className="h-[250px] sm:h-[350px] md:h-[450px] xl:h-[550px] xl:flex-[0.42] w-full flex items-center justify-center"
       >
         <EarthCanvas />
       </motion.div>
